@@ -12,6 +12,7 @@ Url:		https://www.kde.org/applications/graphics/kgraphviewer
 Source0:	https://download.kde.org/stable/release-service/%{version}/src/%{name}-%{version}.tar.xz
 BuildRequires:	cmake(ECM)
 BuildRequires:	cmake(KF6CoreAddons)
+BuildRequires:	cmake(KF6I18n)
 BuildRequires:	cmake(KF6DocTools)
 BuildRequires:	cmake(KF6Parts)
 BuildRequires:	cmake(KF6KIO)
@@ -30,6 +31,9 @@ BuildRequires:	cmake(Qt6Widgets)
 BuildRequires:	desktop-file-utils
 BuildRequires:	boost-devel
 BuildRequires:	pkgconfig(libcgraph)
+BuildRequires:	pkgconfig(libgvc)
+BuildRequires:	pkgconfig(libcdt)
+BuildRequires:	pkgconfig(libpathplan)
 
 BuildSystem:	cmake
 BuildOption:	-DKDE_INSTALL_USE_QT_SYS_PATHS:BOOL=ON
